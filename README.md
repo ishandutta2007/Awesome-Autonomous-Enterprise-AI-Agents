@@ -139,3 +139,19 @@ A curated list of the best open-source autonomous enterprise AI agents, multi-ag
 * [Letta (formerly MemGPT)](https://letta.com) - Open-source framework for building stateful AI agents with self-editing long-term memory and persistent reasoning across sessions. ([Source Code](https://github.com))
 
 * [E2B Code Interpreter](https://e2b.dev) - Open-source secure cloud sandbox runtime built on Firecracker microVMs for safely executing AI-generated code and agent tool calls. ([Source Code](https://github.com))
+
+---
+
+## SaaS / Hosted Platforms
+
+### Sector Overview & Market Dynamics
+
+The global enterprise AI agents market is valued at roughly **$10.9B–$11.55B in 2026** (up from ~$7.0B–$7.8B in 2025, growing at ~43%–50% CAGR). The sector exhibits a **dual-layer structure**: **highly concentrated** at the foundational infrastructure and core enterprise suite layer (dominated by hyperscalers and incumbents), while **highly fragmented** at the agent application and vertical workflow layer across thousands of specialized startups.
+
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Devin (Cognition AI)](https://devin.ai)** | Autonomous AI software engineering agent with shell, editor, and browser capabilities. | **$20/mo** (Pro) | **$0/mo Free Tier:** Light ACU quota, limited model availability, unlimited inline edits & Tab completions. | **~$48B valuation** (~$1B ARR) |
+| **[Gumloop](https://gumloop.com)** | No-code AI workflow and agent automation platform for enterprise teams. | **$37/mo** (Pro, 20,000 credits/mo) | **14-day free trial** of Pro plan (20,000 credits, 5 concurrent runs, credit card required; no permanent free tier). | **~$250M–$500M valuation** (~$1.1M+ ARR) |
+| **[Stack AI](https://stack-ai.com)** | No-code enterprise AI agent and workflow builder (acquired by Asana). | **$0/mo** (Free) / Custom Enterprise | **$0/mo Free Tier:** 500 runs/month, up to 2 projects, 1 user seat, Discord community support. | **~$75M acquisition** (~$3M ARR) |
+| **[Lindy AI](https://lindy.ai)** | No-code platform for building autonomous AI employees and business workflows. | **$29.99/user/mo** (Team, 3,000 credits/mo) | **7-day free trial** with **$50 in free credits** (no credit card required; expires after 7 days). | **~$50M–$54M raised** (~$5M+ ARR) |
+| **[Relevance AI](https://relevanceai.com)** | Enterprise B2B platform for building multi-agent AI workforces and digital workers. | **$19/mo** billed annually ($29/mo monthly, 2,500 actions) | **Public free tier retired**; restricted to sales-assisted pilots (legacy free tier was ~200 actions/month). | **~$39M+ raised** (~$2.9M ARR) |
